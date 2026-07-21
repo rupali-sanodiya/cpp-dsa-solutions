@@ -1,27 +1,24 @@
 #include <iostream>
+#include <bits/stdc++.h>
 using namespace std;
 int main()
 {
-    int n ;
-cout<"enter a size of array : ";
+int n ;
+cout<<"enter a size of array : ";
 cin>>n;
-int arr[n];
-for(int i=o ; i<n; i++)
-{cin>>arr[i];}
+int arr[n] ;
+for(int i=0 ; i<n; i++)
+{ cin>>arr[i]; }
 
-int i=0;  //first endex
-int j=n-1;  //second endex
+int i=0; 
+int j=n-1;  
 while (i<j)
 { 
-    int temp=a[i];
-   int a[i]=a[j];
-   int a[j]=temp;loop
-    i++;
-    j--;
+  swap(arr[i],arr[j]);
 }
 cout<<endl;
 for(int i=0; i<n; i++)
-{cout<<a[i]<<",";}
+{ cout<<arr[i]<<" ";}
 
 }
 
